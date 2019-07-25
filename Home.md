@@ -34,7 +34,7 @@
             用法：
         </p>
         <p style="box-sizing: border-box; margin-top: 10px; margin-bottom: 10px; padding: 0px; line-height: 1.5;">
-            先引用相应的js文件，再调用ajax()这个函数。
+            先引用相应的js文件，再调用ajax()。
         </p>
         <pre style="box-sizing: border-box; overflow: auto; font-family: Menlo, Monaco, Consolas, &quot;Courier New&quot;, monospace; font-size: 13px; padding: 0px; margin-top: 10px; margin-bottom: 10px; line-height: 1.5; word-break: break-all; word-wrap: break-word; background-color: rgb(245, 245, 245); border: 1px solid rgb(204, 204, 204); border-radius: 4px;">&lt;script src=&quot;http://148.70.186.168/ajax.js&quot; type=&quot;text/javascript&quot;&gt;&lt;/script&gt;</pre>
     </li>
