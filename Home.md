@@ -1,5 +1,5 @@
 <h3 style="color: rgb(39, 56, 73); pointer-events: none; margin: 52px 0px 1.2em; line-height: 1.2; position: relative; font-family: &quot;Source Sans Pro&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif; white-space: normal; background-color: rgb(255, 255, 255);">
-    <a href="https://cn.vuejs.org/v2/api/#Vue-set" class="headerlink" title="Vue.set( target, propertyName/index, value )" style="text-decoration-line: none; color: rgb(39, 56, 73); pointer-events: auto;">ajax(url, data,callback)</a>
+    ajax(url, data,callback)
 </h3>
 <ul style="line-height: 1.4em; margin-top: 1.2em; margin-bottom: -1.2em; padding-bottom: 1.2em; position: inherit; z-index: 1; padding-left: 1.25em; color: rgb(48, 68, 85); font-family: &quot;Source Sans Pro&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif; white-space: normal; background-color: rgb(255, 255, 255);" class=" list-paddingleft-2">
     <li>
